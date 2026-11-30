@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scenic Rim Studios — Podcast &amp; video recording studio, Canungra</title>
+<meta name="description" content="Record your podcast or business content in the Scenic Rim hinterland. Choose a package and leave with content ready to publish. Canungra, QLD.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Scenic Rim Studios">
+<meta property="og:description" content="A room built for good conversations. Podcast and video recording in Canungra, Scenic Rim, QLD.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.scenicrimstudios.com.au/">
+<meta property="og:image" content="https://www.scenicrimstudios.com.au/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.scenicrimstudios.com.au/images/og.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --ink: #1a1c17;
+    --olive: #3d4630;
+    --olive-mid: #5c6748;
+    --olive-tint: #f1f2ec;
+    --olive-line: #dcded2;
+    --muted: #6c7065;
+    --paper: #ffffff;
+  }
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Archivo", system-ui, sans-serif; overflow-x: hidden; }
+  * { box-sizing: border-box; }
+  h1, h2, h3 { margin: 0; font-weight: 500; line-height: 1.08; letter-spacing: -0.028em; }
+  p { margin: 0; }
+  a { color: var(--olive); text-decoration: none; }
+  a:hover { color: var(--olive-mid); }
+  button, input, select, textarea { font-family: inherit; }
+  :focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; }
+  ::selection { background: #dfe3d2; }
+  img { display: block; }
+  .w { width: 100%; max-width: 1080px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+  .h1 { font-size: clamp(38px, 8.6vw, 76px); }
+  .h2 { font-size: clamp(28px, 5.4vw, 44px); }
+  .lede { font-size: clamp(17px, 4vw, 20px); line-height: 1.6; color: var(--muted); }
+  .eyebrow { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--olive-mid); font-weight: 500; }
+  .body { font-size: 17px; line-height: 1.7; color: var(--muted); }
+  .btn-olive { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border-radius: 2px; background: var(--olive); color: #fff; font-size: 16px; font-weight: 500; border: none; cursor: pointer; transition: background .18s ease; }
+  .btn-olive:hover { background: var(--olive-mid); color: #fff; }
+  .btn-line { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; border-radius: 2px; border: 1px solid var(--olive-line); color: var(--ink); font-size: 16px; font-weight: 500; background: transparent; cursor: pointer; transition: border-color .18s ease; }
+  .btn-line:hover { border-color: var(--olive); color: var(--ink); }
+  .fld { display: flex; flex-direction: column; gap: 7px; }
+  .fld label { font-size: 13px; letter-spacing: 0.04em; color: var(--muted); }
+  .inp { width: 100%; min-height: 50px; border: 1px solid var(--olive-line); border-radius: 2px; background: #fff; padding: 0 14px; font-size: 16px; color: var(--ink); }
+  .inp:focus { border-color: var(--olive); outline: none; }
+  .hero { position: relative; width: 100%; background: #23281c; overflow: hidden; }
+  .hero-media { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #23281c; }
+  .hero-media video { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .hero-scrim { display: none; }
+  .hero-copy { position: relative; padding-top: 28px; padding-bottom: 40px; pointer-events: none; }
+  .hero-copy > * { pointer-events: auto; }
+  .sec { padding-top: clamp(72px, 13vw, 132px); }
+  .two { display: grid; gap: 40px; grid-template-columns: 1fr; }
+  .three { display: grid; gap: 0; grid-template-columns: 1fr; }
+  .gal { display: grid; gap: 10px; grid-template-columns: 1fr; }
+  .foot { display: grid; gap: 32px; grid-template-columns: 1fr; }
+  .f2 { display: grid; gap: 18px; grid-template-columns: 1fr; }
+  .desk { display: none; }
+  .hp { position: absolute; left: -9999px; }
+  #mobMenu { display: none; flex-direction: column; }
+  #mobMenu[data-open="1"] { display: flex; }
+  @media (min-width: 860px) { #mobMenu { display: none !important; } }
+  .faq-q { width: 100%; display: flex; gap: 20px; align-items: center; justify-content: space-between; text-align: left; background: transparent; border: none; cursor: pointer; padding: 22px 0; min-height: 62px; font-size: 17px; font-weight: 500; color: var(--ink); }
+  .faq-a { padding: 0 0 24px; font-size: 16px; line-height: 1.7; color: var(--muted); max-width: 60ch; display: none; }
+  .faq-item[data-open="1"] .faq-a { display: block; }
+  .faq-sign { flex: none; font-size: 20px; color: var(--olive-mid); line-height: 1; }
+  .pk { display: grid; gap: 14px; grid-template-columns: 1fr; margin-top: 44px; }
+  .pk-card { display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 3vw, 32px); border: 1px solid var(--olive-line); background: #fff; color: var(--ink); }
+  .pk-card.dark { background: var(--olive); border-color: var(--olive); color: #fff; }
+  .pk-card .nm { font-size: 22px; font-weight: 500; letter-spacing: -0.015em; }
+  .pk-card .pr { font-size: 40px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+  .pk-card .pr small { font-size: 15px; letter-spacing: 0; font-weight: 400; color: var(--muted); margin-right: 4px; }
+  .pk-card.dark .pr small, .pk-card.dark .len, .pk-card.dark li { color: rgba(255,255,255,0.82); }
+  .pk-card .len { font-size: 14px; color: var(--muted); }
+  .pk-card ul { list-style: none; margin: 4px 0 0; padding: 0; display: grid; }
+  .pk-card li { padding: 10px 0; border-top: 1px solid var(--olive-line); font-size: 15px; line-height: 1.45; color: var(--ink); }
+  .pk-card.dark li { border-top-color: rgba(255,255,255,0.18); }
+  .pk-card .txt { font-size: 15px; line-height: 1.6; color: var(--muted); }
+  .pk-card .tag { align-self: flex-start; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 5px 10px; border: 1px solid rgba(255,255,255,0.4); color: #fff; }
+  .pk-card .go { margin-top: auto; padding-top: 8px; }
+  .pk-card.dark .btn-olive { background: #fff; color: var(--olive); }
+  .fit { margin-top: 6px; font-size: 14px; color: var(--muted); }
+  .fit a { text-decoration: underline; text-underline-offset: 3px; }
+  @media (min-width: 700px) { .pk { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 860px) {
+    .w { padding-left: 44px; padding-right: 44px; }
+    .hero { min-height: 78vh; display: flex; align-items: flex-end; }
+    .hero-media { position: absolute; inset: 0; aspect-ratio: auto; }
+    .hero-media video { object-fit: cover; object-position: 50% 33%; opacity: 0.9; }
+    .hero-scrim { display: block; position: absolute; inset: 0; background: linear-gradient(to top, rgba(16,18,13,0.86) 0%, rgba(16,18,13,0.62) 50%, rgba(16,18,13,0.42) 100%); pointer-events: none; }
+    .hero-copy { padding-top: 120px; padding-bottom: clamp(44px, 7vw, 76px); }
+
+    .two { grid-template-columns: 1fr 1fr; gap: 80px; }
+    .three { grid-template-columns: repeat(3, 1fr); gap: 0 48px; }
+    .gal { grid-template-columns: repeat(6, 1fr); gap: 14px; }
+    .gs4 { grid-column: span 4; }
+    .gs2 { grid-column: span 2; }
+    .foot { grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 48px; }
+    .f2 { grid-template-columns: 1fr 1fr; gap: 20px 24px; }
+    .desk { display: flex; }
+    .mob { display: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header style="position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--olive-line)">
+  <div class="w" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 70px">
+    <a href="#top" style="display: flex; align-items: center; gap: 11px; color: var(--ink)">
+      <svg width="34" height="34" viewBox="0 0 72 72" fill="none" style="flex: none; display: block">
+        <circle cx="36" cy="36" r="34.5" stroke="#3d4630" stroke-width="2.6"></circle>
+        <path d="M12 46 L26 30 L36 40 L50 24 L60 34" stroke="#3d4630" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+      <span style="display: flex; flex-direction: column; gap: 2px; line-height: 1">
+        <span style="font-size: 15px; font-weight: 500; letter-spacing: -0.015em">Scenic Rim</span>
+        <span style="font-size: 9px; letter-spacing: 0.26em; text-transform: uppercase; color: var(--olive)">Studios</span>
+      </span>
+    </a>
+    <nav class="desk" style="align-items: center; gap: 32px; font-size: 15px">
+      <a href="#studio" style="color: var(--muted)">Studio</a>
+      <a href="#sessions" style="color: var(--muted)">Sessions</a>
+      <a href="#packages" style="color: var(--muted)">Packages</a>
+      <a href="#about" style="color: var(--muted)">About</a>
+      <a href="#faq" style="color: var(--muted)">FAQ</a>
+      <a href="/book" class="btn-olive" style="min-height: 42px; padding: 0 20px; font-size: 15px">Book a session</a>
+    </nav>
+    <button type="button" class="mob" id="menuBtn" aria-label="Menu" aria-expanded="false" style="display: inline-flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; width: 46px; height: 46px; border: 1px solid var(--olive-line); background: transparent; border-radius: 2px; cursor: pointer">
+      <span style="display: block; width: 17px; height: 1.5px; background: var(--ink)"></span>
+      <span style="display: block; width: 17px; height: 1.5px; background: var(--ink)"></span>
+    </button>
+  </div>
+  <div class="w" id="mobMenu" style="padding-bottom: 22px; border-top: 1px solid var(--olive-line)">
+    <a href="#studio" style="padding: 15px 0; font-size: 18px; color: var(--ink); border-bottom: 1px solid var(--olive-line)">Studio</a>
+    <a href="#sessions" style="padding: 15px 0; font-size: 18px; color: var(--ink); border-bottom: 1px solid var(--olive-line)">Sessions</a>
+    <a href="#packages" style="padding: 15px 0; font-size: 18px; color: var(--ink); border-bottom: 1px solid var(--olive-line)">Packages</a>
+    <a href="#about" style="padding: 15px 0; font-size: 18px; color: var(--ink); border-bottom: 1px solid var(--olive-line)">About</a>
+    <a href="#faq" style="padding: 15px 0; font-size: 18px; color: var(--ink)">FAQ</a>
+    <a href="/book" class="btn-olive" style="margin-top: 16px; width: 100%">Book a session</a>
+  </div>
+</header>
+
+<section id="top" class="hero">
+  <div class="hero-media">
+    <video src="video/producer.mp4" poster="images/hero-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="The recording room at Scenic Rim Studios" ></video>
+  </div>
+  <div class="hero-scrim"></div>
+  <div class="w hero-copy">
+    <div style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.78); font-weight: 500">Canungra · Scenic Rim, QLD</div>
+    <h1 class="h1" style="margin-top: 20px; max-width: 19ch; color: #fff; text-wrap: balance">Show up with your ideas. Get professional content ready to publish.</h1>
+    <p class="lede" style="margin-top: 22px; max-width: 50ch; color: rgba(255,255,255,0.82)">Record your podcast or business content at Scenic Rim Studios in Canungra. We handle the cameras, sound and recording. Choose what you want to create, and we’ll guide you through the rest.</p>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 34px; pointer-events: auto">
+      <a href="#packages" class="btn-olive">Find my session</a>
+      <a href="#studio" class="btn-line" style="border-color: rgba(255,255,255,0.4); color: #fff">See the room</a>
+      <span style="font-size: 15px; color: rgba(255,255,255,0.78)">Sessions from $250 an hour</span>
+    </div>
+  </div>
+</section>
+
+<section id="studio" class="sec">
+  <div class="w">
+    <div class="eyebrow">The studio</div>
+    <div class="two" style="margin-top: 28px; align-items: start">
+      <div>
+        <h2 class="h2" style="max-width: 14ch">A real studio, out here.</h2>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 18px">
+        <p class="body">Scenic Rim Studios is based in Canungra, an easy drive from the Gold Coast, Brisbane and everywhere in between.</p>
+        <p class="body">The studio is treated, lit and designed around the way podcasts are actually made today — video first, with professional audio to match.</p>
+        <p class="body">It's calm without feeling sterile. Soft furnishings, controlled lighting and full blackout when you want complete control over the look. It's a space that feels comfortable enough to settle into for a few hours when the conversation runs long.</p>
+        <p class="body">A studio built for good conversations, great content and a genuinely enjoyable experience.</p>
+      </div>
+    </div>
+    <div style="margin-top: clamp(44px, 7vw, 72px); background: var(--olive-tint); padding: clamp(28px, 4vw, 44px)">
+      <div class="eyebrow">Room specs</div>
+      <ul style="list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 0; grid-template-columns: 1fr">
+        <li style="padding: 14px 0; border-bottom: 1px solid var(--olive-line); font-size: 16px; line-height: 1.45; color: var(--ink)">Up to 3 camera angles</li>
+        <li style="padding: 14px 0; border-bottom: 1px solid var(--olive-line); font-size: 16px; line-height: 1.45; color: var(--ink)">Up to 2 Shure MV7 microphones</li>
+        <li style="padding: 14px 0; border-bottom: 1px solid var(--olive-line); font-size: 16px; line-height: 1.45; color: var(--ink)">Universal Audio interface</li>
+        <li style="padding: 14px 0; border-bottom: 1px solid var(--olive-line); font-size: 16px; line-height: 1.45; color: var(--ink)">Reference headphones</li>
+        <li style="padding: 14px 0; border-bottom: 1px solid var(--olive-line); font-size: 16px; line-height: 1.45; color: var(--ink)">Wide variety of furnishings and backdrops</li>
+        <li style="padding: 14px 0; border-bottom: 1px solid var(--olive-line); font-size: 16px; line-height: 1.45; color: var(--ink)">Acoustically treated room, fully blackout capable</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="sessions" class="sec">
+  <div class="w">
+    <div class="eyebrow">Sessions</div>
+    <h2 class="h2" style="margin-top: 24px; max-width: 16ch">What people record here.</h2>
+    <div class="three" style="margin-top: 46px">
+      <div style="padding: 24px 0; border-top: 1px solid var(--olive-line); display: flex; flex-direction: column; gap: 10px">
+        <span style="font-size: 12px; letter-spacing: 0.16em; color: var(--olive-mid); font-weight: 500">01</span>
+        <div style="font-size: 20px; font-weight: 500; letter-spacing: -0.015em">Video podcasts</div>
+        <p style="font-size: 16px; line-height: 1.6; color: var(--muted)">Multi-camera, broadcast audio, ready for YouTube, Spotify Video and short form.</p>
+        <p class="fit">Suits <a href="#packages">Record My Episode</a></p>
+      </div>
+      <div style="padding: 24px 0; border-top: 1px solid var(--olive-line); display: flex; flex-direction: column; gap: 10px">
+        <span style="font-size: 12px; letter-spacing: 0.16em; color: var(--olive-mid); font-weight: 500">02</span>
+        <div style="font-size: 20px; font-weight: 500; letter-spacing: -0.015em">Coaching &amp; VSLs</div>
+        <p style="font-size: 16px; line-height: 1.6; color: var(--muted)">Coaching sessions, video sales letters and online courses. Studio-quality recording for online businesses.</p>
+        <p class="fit">Suits <a href="#packages">Build My Own Session</a></p>
+      </div>
+      <div style="padding: 24px 0; border-top: 1px solid var(--olive-line); display: flex; flex-direction: column; gap: 10px">
+        <span style="font-size: 12px; letter-spacing: 0.16em; color: var(--olive-mid); font-weight: 500">03</span>
+        <div style="font-size: 20px; font-weight: 500; letter-spacing: -0.015em">Brand &amp; social</div>
+        <p style="font-size: 16px; line-height: 1.6; color: var(--muted)">Short-form social, brand content and voiceovers. Recorded once, ready to publish.</p>
+        <p class="fit">Suits <a href="#packages">Build My Content Bank</a></p>
+      </div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 40px">
+      <span style="border: 1px solid var(--olive-line); border-radius: 999px; padding: 7px 15px; font-size: 14px; color: var(--muted)">Audio podcasts</span>
+      <span style="border: 1px solid var(--olive-line); border-radius: 999px; padding: 7px 15px; font-size: 14px; color: var(--muted)">Video podcasts</span>
+      <span style="border: 1px solid var(--olive-line); border-radius: 999px; padding: 7px 15px; font-size: 14px; color: var(--muted)">Online courses</span>
+      <span style="border: 1px solid var(--olive-line); border-radius: 999px; padding: 7px 15px; font-size: 14px; color: var(--muted)">Coaching &amp; VSLs</span>
+      <span style="border: 1px solid var(--olive-line); border-radius: 999px; padding: 7px 15px; font-size: 14px; color: var(--muted)">Short-form social</span>
+      <span style="border: 1px solid var(--olive-line); border-radius: 999px; padding: 7px 15px; font-size: 14px; color: var(--muted)">Brand content</span>
+      <span style="border: 1px solid var(--olive-line); border-radius: 999px; padding: 7px 15px; font-size: 14px; color: var(--muted)">Remote guests</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w">
+    <div class="eyebrow" style="margin-bottom: 26px">Inside the room</div>
+    <div class="gal">
+      <div class="gs4">
+        <img src="images/g1.webp" alt="Host at the desk" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
+      </div>
+      <div class="gs2">
+        <img src="images/g2.webp" alt="Guest at the mic" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+      </div>
+      <div class="gs2">
+        <img src="images/g3.webp" alt="Camera detail" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+      </div>
+      <div class="gs4">
+        <img src="images/g4.webp" alt="Wide shot of the set" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="packages" class="sec">
+  <div class="w">
+    <div class="eyebrow">Packages</div>
+    <h2 class="h2" style="margin-top: 24px; max-width: 16ch">What do you want to leave with?</h2>
+    <p class="lede" style="margin-top: 20px; max-width: 52ch">Every session includes the studio, the full gear stack, an engineer, and a multicam edit delivered to a private gallery within 72 hours.</p>
+    <div class="pk">
+      <div class="pk-card">
+        <div class="nm">Record My Episode</div>
+        <div class="pr">$400</div>
+        <div class="len">1-hour studio session</div>
+        <ul>
+          <li>Studio, full gear stack and an engineer</li>
+          <li>Multicam edit, delivered within 72 hours</li>
+          <li>Episode finishing: stumbles removed, branded intro and outro</li>
+        </ul>
+        <div class="go"><a href="/book?package=episode" class="btn-olive">Book this</a></div>
+      </div>
+      <div class="pk-card dark">
+        <span class="tag">For podcast + social content</span>
+        <div class="nm">Build My Content Bank</div>
+        <div class="pr">$1,700</div>
+        <div class="len">2-hour studio session</div>
+        <ul>
+          <li>Studio, full gear stack and an engineer</li>
+          <li>Multicam edit, delivered within 72 hours</li>
+          <li>Episode finishing: stumbles removed, branded intro and outro</li>
+          <li>Six vertical reels ready to post</li>
+        </ul>
+        <div class="go"><a href="/book?package=bank" class="btn-olive">Book this</a></div>
+      </div>
+      <div class="pk-card">
+        <div class="nm">Build My Own Session</div>
+        <div class="pr"><small>from</small>$250</div>
+        <div class="len">$250 per hour, 1 to 4 hours</div>
+        <ul>
+          <li>Studio, full gear stack and an engineer</li>
+          <li>Multicam edit, delivered within 72 hours</li>
+        </ul>
+        <p class="txt">Add finishing, reels or a trailer to any session.</p>
+        <div class="go"><a href="/book?package=custom" class="btn-line">Build my session</a></div>
+      </div>
+      <div class="pk-card">
+        <div class="nm">Launch My Show</div>
+        <div class="pr" style="font-size: 26px; letter-spacing: -0.02em">Let’s plan your launch</div>
+        <p class="txt">Show branding and launch assets start from $1,150. Recording and editing are priced separately. Tell us about your show and we’ll put a plan and quote together with you.</p>
+        <div class="go"><a href="/book?package=launch" class="btn-line">Plan my launch</a></div>
+      </div>
+    </div>
+    <p style="margin-top: 18px; font-size: 14px; color: var(--muted)">All prices in AUD and include GST. Extra reels are $150 each, episode finishing is $150 per recorded hour, and an episode trailer is $495. Choose a time and pay online to lock it in.</p>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <div class="w">
+    <div class="eyebrow">Built here, by a local</div>
+    <div class="two" style="margin-top: 28px; align-items: start">
+      <div style="display: flex; flex-direction: column; gap: 18px">
+        <h2 class="h2" style="max-width: 13ch">We made one out here.</h2>
+        <p class="body">I'm Alister — a photographer and storymaker. For a long time, I felt like a space like this was missing out here in the Scenic Rim: not too big, not sterile — just that sweet spot between welcoming and elevated. Somewhere you'd actually want to create in.</p>
+        <p class="body">So I built it. Treated walls, two mics, three cameras and someone on hand who handles the technical, so you can stay in the conversation.</p>
+        <p class="body">I work as a commercial producer and creative director, making brand films for trades, construction and engineering businesses. So your session is run by a working producer, not just someone who presses record.</p>
+        <p style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--olive-mid); margin-top: 6px">Quiet · Considered · Local</p>
+      </div>
+      <img src="images/about.webp" alt="Alister at Scenic Rim Studios" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover">
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="sec">
+  <div class="w">
+    <div class="eyebrow">Common questions</div>
+    <h2 class="h2" style="margin-top: 24px; max-width: 14ch">Clear answers, no fine print.</h2>
+    <div id="faqList" style="margin-top: 40px; max-width: 760px; border-top: 1px solid var(--olive-line)">
+      <div class="faq-item" data-open="0" style="border-bottom: 1px solid var(--olive-line)">
+        <button type="button" class="faq-q"><span>How do I book a session?</span><span class="faq-sign">+</span></button>
+        <p class="faq-a">Send an enquiry with the package you’re after, your preferred date and session length. We’ll confirm the time by email along with parking, prep notes and what to bring.</p>
+      </div>
+      <div class="faq-item" data-open="0" style="border-bottom: 1px solid var(--olive-line)">
+        <button type="button" class="faq-q"><span>What’s included in the price?</span><span class="faq-sign">+</span></button>
+        <p class="faq-a">Every session includes studio time, the full gear stack, an engineer to set you up and press record, and a multicam edit delivered to a private gallery within 72 hours. Episode finishing (stumbles removed, branded intro and outro) and reels are included in some packages, or you can add them to any session.</p>
+      </div>
+      <div class="faq-item" data-open="0" style="border-bottom: 1px solid var(--olive-line)">
+        <button type="button" class="faq-q"><span>What’s the difference between the multicam edit and episode finishing?</span><span class="faq-sign">+</span></button>
+        <p class="faq-a">The multicam edit is your recording cut between the camera angles. Episode finishing goes further: we remove the stumbles and add a branded intro and outro so the episode is ready to publish.</p>
+      </div>
+      <div class="faq-item" data-open="0" style="border-bottom: 1px solid var(--olive-line)">
+        <button type="button" class="faq-q"><span>I’ve never done this. Will it be awkward?</span><span class="faq-sign">+</span></button>
+        <p class="faq-a">You don’t touch any gear. Your engineer handles the cameras, sound and recording, so all you need to do is talk. Send your run sheet before the day and it’ll be set up when you arrive.</p>
+      </div>
+      <div class="faq-item" data-open="0" style="border-bottom: 1px solid var(--olive-line)">
+        <button type="button" class="faq-q"><span>Can I bring a guest or co-host?</span><span class="faq-sign">+</span></button>
+        <p class="faq-a">Yes. Up to two people can sit at the mic, and the room has three camera angles. Guests can also join remotely.</p>
+      </div>
+      <div class="faq-item" data-open="0" style="border-bottom: 1px solid var(--olive-line)">
+        <button type="button" class="faq-q"><span>Do you record video as well as audio?</span><span class="faq-sign">+</span></button>
+        <p class="faq-a">Yes. The room is built video first, with multi-camera and studio lighting. Files come out ready for YouTube, Spotify Video or short form.</p>
+      </div>
+      <div class="faq-item" data-open="0" style="border-bottom: 1px solid var(--olive-line)">
+        <button type="button" class="faq-q"><span>Where exactly is the studio?</span><span class="faq-sign">+</span></button>
+        <p class="faq-a">In Canungra, in the Scenic Rim — an easy drive from the Gold Coast and around an hour from Brisbane. The full address and parking directions come with your booking confirmation.</p>
+      </div>
+      <div class="faq-item" data-open="0" style="border-bottom: 1px solid var(--olive-line)">
+        <button type="button" class="faq-q"><span>Can I record with remote guests?</span><span class="faq-sign">+</span></button>
+        <p class="faq-a">Yes. Fast internet and a teleprompter for recording via Riverside or similar.</p>
+      </div>
+      <div class="faq-item" data-open="0" style="border-bottom: 1px solid var(--olive-line)">
+        <button type="button" class="faq-q"><span>What if I need to cancel or move my session?</span><span class="faq-sign">+</span></button>
+        <p class="faq-a">With 5 or more days’ notice you get a full credit toward a future session. With 2 to 4 days, a 50% credit. Under 48 hours, no credit. Credits last 12 months, and brand bouquets can’t be credited inside 5 days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="enquire" class="sec">
+  <div class="w">
+    <div style="background: var(--olive-tint); padding: clamp(30px, 5vw, 56px)">
+      <div class="eyebrow">Book a session</div>
+      <h2 class="h2" style="margin-top: 22px; max-width: 14ch">Tell us what you're making.</h2>
+      <p class="lede" style="margin-top: 18px; max-width: 50ch">Pick your package, choose a time and pay online. It takes a few minutes and your session is locked in straight away.</p>
+      <div style="margin-top: 28px"><a href="/book" class="btn-olive">Book online</a></div>
+      <p class="body" style="margin-top: 40px; max-width: 50ch">Not sure which fits, or have a question first? Send us a message below and ask for a free 15-minute chat, or come and see the studio. We usually reply the same day.</p>
+      <div style="margin-top: 24px">
+        <iframe height="699" style="width: 100%; max-width: 790px; border: 0; display: block;" id="sn-form-2lc4t" src="https://app.studioninja.co/contactform/parser/0a800fc8-6fb5-154f-816f-b58d2d8a012d/0a800fc8-8b24-1496-818b-401c128b309f" allowfullscreen></iframe>
+        <script type="text/javascript" data-iframe-id="sn-form-2lc4t" src="https://app.studioninja.co/client-assets/form-render/assets/scripts/iframeResizer.js"></script>
+      </div>
+      <p style="margin-top: 18px; font-size: 14px; color: var(--muted)">Or call 0477 772 903 — Monday to Friday, 9am to 4pm.</p>
+      
+    </div>
+  </div>
+</section>
+
+<footer style="margin-top: clamp(72px, 12vw, 128px); border-top: 1px solid var(--olive-line); padding: 56px 0 40px">
+  <div class="w">
+    <div class="foot">
+      <div>
+        <div style="display: flex; align-items: center; gap: 13px">
+          <svg width="40" height="40" viewBox="0 0 72 72" fill="none" style="flex: none; display: block">
+            <circle cx="36" cy="36" r="34.5" stroke="#3d4630" stroke-width="2.2"></circle>
+            <path d="M12 46 L26 30 L36 40 L50 24 L60 34" stroke="#3d4630" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span style="display: flex; flex-direction: column; gap: 3px; line-height: 1">
+            <span style="font-size: 17px; font-weight: 500; letter-spacing: -0.015em">Scenic Rim</span>
+            <span style="font-size: 10px; letter-spacing: 0.26em; text-transform: uppercase; color: var(--olive)">Studios</span>
+          </span>
+        </div>
+        <p style="margin-top: 12px; font-size: 15px; line-height: 1.6; color: var(--muted); max-width: 30ch">A quiet, considered recording room in the Scenic Rim hinterland.</p>
+      </div>
+      <div>
+        <div class="eyebrow">Visit</div>
+        <p style="margin-top: 12px; font-size: 15px; line-height: 1.7; color: var(--muted)">Canungra<br>Scenic Rim, QLD 4275</p>
+      </div>
+      <div>
+        <div class="eyebrow">Hours</div>
+        <p style="margin-top: 12px; font-size: 15px; line-height: 1.7; color: var(--muted)">Monday to Friday<br>9am to 4pm</p>
+      </div>
+      <div>
+        <div class="eyebrow">Connect</div>
+        <p style="margin-top: 12px; font-size: 15px; line-height: 1.7"><a href="tel:0477772903">0477 772 903</a><br><a href="mailto:hi@alisterrandell.com">hi@alisterrandell.com</a></p>
+      </div>
+    </div>
+    <p style="margin-top: 48px; font-size: 13px; color: var(--muted)">Scenic Rim Studios · Canungra, Queensland. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  var btn = document.getElementById('menuBtn');
+  var menu = document.getElementById('mobMenu');
+  btn.addEventListener('click', function () {
+    var open = menu.getAttribute('data-open') !== '1';
+    menu.setAttribute('data-open', open ? '1' : '0');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { menu.setAttribute('data-open', '0'); btn.setAttribute('aria-expanded', 'false'); }
+  });
+  document.querySelectorAll('#faqList .faq-item').forEach(function (item) {
+    item.querySelector('.faq-q').addEventListener('click', function () {
+      var wasOpen = item.getAttribute('data-open') === '1';
+      document.querySelectorAll('#faqList .faq-item').forEach(function (o) {
+        o.setAttribute('data-open', '0');
+        o.querySelector('.faq-sign').textContent = '+';
+      });
+      if (!wasOpen) { item.setAttribute('data-open', '1'); item.querySelector('.faq-sign').textContent = '−'; }
+    });
+  });
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="46336176-a081-4c1a-a78c-73b928f2ae12" data-app-host="app.netlify.com" data-account-tier="free"></script>
