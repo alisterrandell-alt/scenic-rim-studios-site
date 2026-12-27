@@ -471,7 +471,7 @@
   // Enquiry form. Goes to the studio's API, which passes it to Twenty.
   (function () {
     var LIVE = /(^|\.)scenicrimstudios\.com\.au$/.test(location.hostname);
-    var API = "https://srsbookingsystem.vercel.app/api/studio-enquiry";
+    var API = "/api/studio-enquiry";
     var f = document.getElementById("enqForm"), err = document.getElementById("enqErr"), btn = document.getElementById("enqBtn"), done = document.getElementById("enqDone");
     function pick(v) { var o = f.querySelector('input[name="making"][value="' + v + '"]'); if (o) o.checked = true; }
     document.querySelectorAll("[data-pick]").forEach(function (a) { a.addEventListener("click", function () { pick(a.getAttribute("data-pick")); }); });

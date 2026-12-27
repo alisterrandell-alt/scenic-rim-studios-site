@@ -1,3 +1,7 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/pay", "destination": "https://srsbookingsystem.vercel.app/api/pay" },
+    { "source": "/api/studio-enquiry", "destination": "https://srsbookingsystem.vercel.app/api/studio-enquiry" }
+  ]
 }

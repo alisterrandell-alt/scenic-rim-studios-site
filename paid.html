@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment · Scenic Rim Studios</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&display=swap">
+<style>
+  :root { --ink: #1a1c17; --olive: #3d4630; --olive-mid: #5c6748; --olive-line: #dcded2; --muted: #6c7065; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #fff; color: var(--ink); font-family: "Archivo", system-ui, sans-serif; -webkit-font-smoothing: antialiased; padding: 32px 24px; }
+  a { color: var(--olive); text-decoration: none; }
+  a:hover { color: var(--olive-mid); }
+  h1 { margin: 0; font-weight: 500; letter-spacing: -0.028em; line-height: 1.08; font-size: clamp(30px, 6vw, 48px); }
+</style>
+</head>
+<body>
+  <main style="width: 100%; max-width: 520px; display: flex; flex-direction: column; gap: 22px">
+    <div style="display: flex; align-items: center; gap: 13px">
+      <svg width="40" height="40" viewBox="0 0 72 72" fill="none" style="flex: none; display: block">
+        <circle cx="36" cy="36" r="34.5" stroke="#3d4630" stroke-width="2.2"></circle>
+        <path d="M12 46 L26 30 L36 40 L50 24 L60 34" stroke="#3d4630" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+      <span style="display: flex; flex-direction: column; gap: 3px; line-height: 1">
+        <span style="font-size: 17px; font-weight: 500; letter-spacing: -0.015em">Scenic Rim</span>
+        <span style="font-size: 10px; letter-spacing: 0.26em; text-transform: uppercase; color: var(--olive)">Studios</span>
+      </span>
+    </div>
+    <h1 id="h">Thanks, you’re booked.</h1>
+    <p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--muted)"><span id="t">Your payment is through and your session is locked in. We’ll email you the address, parking and what to bring.</span> Any questions, call <a href="tel:0477772903">0477 772 903</a>.</p>
+    <a href="/" style="align-self: flex-start; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; border: 1px solid var(--olive-line); border-radius: 2px; color: var(--ink); font-size: 16px; font-weight: 500">Back to the site</a>
+  </main>
+<script>
+  var m = { already: ["This one’s already paid.", "There’s nothing more to pay. Your session is locked in."],
+    problem: ["That link isn’t working.", "Nothing has been charged. Get in touch and we’ll send you a new one."] }[new URLSearchParams(location.search).get("state")];
+  if (m) { document.getElementById("h").textContent = m[0]; document.getElementById("t").textContent = m[1]; }
+</script>
+</body>
+</html>
